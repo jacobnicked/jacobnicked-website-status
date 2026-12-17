@@ -7,37 +7,41 @@ sites:
     url: https://jacobnicked.com
   - name: Jacob Nicked Blog
     url: https://blog.jacobnicked.com
+  - name: Jacob Nicked Webring
+    url: https://webring.jacobnicked.com
   - name: Jacob Nicked Tech
     url: https://tech.jacobnicked.com
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
+  # Uncomment the `baseUrl` line if you don't have a custom domain & add your repo name there
   cname: status.jacobnicked.com
   user-agent: jacobnicked
   # baseUrl: /your-repo-name
   logoUrl: https://jacobnicked.com/favicon.jpg
   favicon: https://jacobnicked.com/files/images/logos/jn-logo-circle.svg
   name: Jacob Nicked Status
-  theme: dark
+  #theme: dark
   assignees:
     - jacobnicked
   navbar:
     - title: Home
-      href: https://jacobnicked.com
-    - title: Status
       href: /
+    - title: Personal Website
+      href: https://jacobnicked.com
     - title: Blog
       href: https://blog.jacobnicked.com
+    - title: Webring
+      url: https://webring.jacobnicked.com
     - title: Tech
       href: https://tech.jacobnicked.com
   metaTags:
     - name: "description"
-      content: "Real-time uptime monitoring for my websites"
+      content: "Uptime monitor & status page for my websites"
     - name: "og:title"
       content: "Jacob Nicked Status"
     - name: "og:description"
-      content: "Real-time uptime monitoring for my websites"
+      content: "Uptime monitor & status page for my websites"
     - name: "og:image"
       content: "https://jacobnicked.com/favicon.jpg"
     - name: "og:image:alt"
@@ -52,21 +56,17 @@ status-website:
       content: "@jacobnicked"
     - name: "twitter:domain"
       content: "jacobnicked.com"
-  links:
+  links: # URLs of non-existent accounts of mine don't work (yet)
     - rel: me
       href: https://mas.to/@jacobnicked
     - rel: me
-      href: https://vernissage.photos/@jacobnicked
+      href: https://pixelfed.social/@jacobnicked
     - rel: me
       href: https://piefed.social/u/jacobnicked
     - rel: me 
       href: https://www.instagram.com/jacobnicked
     - rel: me 
       href: https://www.instagram.com/jacobnicked.pl
-    - rel: me  
-      href: https://www.instagram.com/jacobnicked  
-    - rel: me  
-      href: https://www.instagram.com/jacobnicked.pl  
     - rel: me  
       href: https://www.instagram.com/jacobnicked.2nd  
     - rel: me  
@@ -84,7 +84,7 @@ status-website:
     - rel: me  
       href: https://www.bsky.app/profile/tech.jacobnicked.com  
     - rel: me  
-      href: https://www.bsky.app/profile/sunniehauz.bsky.social  
+      href: https://www.bsky.app/profile/sunniehauz.top
     - rel: me  
       href: https://www.threads.com/@jacobnicked  
     - rel: me  
@@ -136,15 +136,11 @@ status-website:
     - rel: me  
       href: https://www.facebook.com/jacobnicked  
     - rel: me  
-      href: https://www.facebook.com/jacobnickedpl  
-    - rel: me  
       href: https://www.github.com/jacobnicked  
     - rel: me  
       href: https://www.loops.video/@jacobnicked  
     - rel: me  
       href: https://www.loops.video/@jacobnicked.2nd  
-    - rel: me  
-      href: https://www.loops.video/@jacobnickedpl  
     - rel: me  
       href: https://www.loops.video/@jacobnickedtech  
     - rel: me  
@@ -176,5 +172,5 @@ status-website:
     - rel: me
       href: https://catodon.rocks/@jacobnicked
 
-# Upptime also supports notifications, assigning issues, and more
+# Upptime also supports notifications, assigning issues, & more
 # See https://upptime.js.org/docs/configuration
