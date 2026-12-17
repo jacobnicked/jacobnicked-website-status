@@ -32,7 +32,7 @@ status-website:
     - title: Blog
       href: https://blog.jacobnicked.com
     - title: Webring
-      url: https://webring.jacobnicked.com
+      href: https://webring.jacobnicked.com
     - title: Tech
       href: https://tech.jacobnicked.com
   metaTags:
